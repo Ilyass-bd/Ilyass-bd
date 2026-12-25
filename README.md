@@ -11,7 +11,7 @@
 
 <h2>About</h2>
 
-<p>Full-stack developer working with .NET Core, React, TypeScript and SQL Server. I modernize legacy VB.NET and ASPX systems into Clean Architecture applications for banking, real estate and healthcare. I'm also completing an engineering degree in AI &amp; Big Data.</p>
+<p>Full-stack developer working with .NET Core, React, TypeScript and SQL Server on banking, real estate and healthcare applications. Migrating old applications to new technologies is a key part of my work: at my current company, I have migrated legacy VB.NET and ASPX applications to .NET Core and React with Clean Architecture, and I continue to do so. I'm also completing an engineering degree in AI &amp; Big Data.</p>
 
 <p>On the side, I build sites for small businesses: available in French, English and Arabic, with ordering or contact by WhatsApp.</p>
 
