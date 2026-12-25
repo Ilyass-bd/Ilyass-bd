@@ -35,17 +35,20 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/Ilyass-bd/smart-restaurant"><img src="https://raw.githubusercontent.com/Ilyass-bd/smart-restaurant/HEAD/screenshots/home.png" alt="Restaurant menu screen" width="220"></a><br>
       <b><a href="https://github.com/Ilyass-bd/smart-restaurant">Restaurant ordering</a></b><br>
-      <sub>Online orders, tracking, staff screen and owner dashboard</sub>
+      <sub>Online orders, tracking, staff screen and owner dashboard</sub><br>
+      <sub><b><a href="https://smart-restaurant.ilyass-bd.workers.dev">Live demo</a></b></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/Ilyass-bd/coffee-shop"><img src="https://raw.githubusercontent.com/Ilyass-bd/coffee-shop/HEAD/web/screenshots/home.png" alt="Coffee shop home screen" width="220"></a><br>
       <b><a href="https://github.com/Ilyass-bd/coffee-shop">Coffee shop</a></b><br>
-      <sub>Order ahead and pick up, with React and ASP.NET Core</sub>
+      <sub>Order ahead and pick up, with React and ASP.NET Core</sub><br>
+      <sub><b><a href="https://abrar-coffee.ilyass-bd.workers.dev">Live demo</a></b></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/Ilyass-bd/AccOffice"><img src="https://raw.githubusercontent.com/Ilyass-bd/AccOffice/HEAD/screenshots/home.png" alt="Accounting office home screen" width="220"></a><br>
       <b><a href="https://github.com/Ilyass-bd/AccOffice">Accounting office</a></b><br>
-      <sub>Price estimate, filing deadlines and WhatsApp requests</sub>
+      <sub>Price estimate, filing deadlines and WhatsApp requests</sub><br>
+      <sub><b><a href="https://accoffice.ilyass-bd.workers.dev">Live demo</a></b></sub>
     </td>
   </tr>
 </table>
@@ -58,8 +61,8 @@
   <li><a href="https://github.com/Ilyass-bd/StockManager"><b>StockManager</b></a>: inventory and portfolio management API with .NET 8 and JWT authentication</li>
   <li><a href="https://github.com/Ilyass-bd/MovieMaster"><b>MovieMaster</b></a>: CRUD app with React, TypeScript and .NET 8</li>
   <li><a href="https://github.com/Ilyass-bd/Travelify"><b>Travelify</b></a>: responsive travel site for Agadir and Taghazout</li>
-  <li><a href="https://github.com/Ilyass-bd/electrotech"><b>Electrotech</b></a>: phone shop that shows which accessories fit your model</li>
-  <li><a href="https://github.com/Ilyass-bd/pharmacie-abrar"><b>Pharmacie Abrar</b></a>: pharmacy showcase with stock check and opening hours</li>
+  <li><a href="https://github.com/Ilyass-bd/electrotech"><b>Electrotech</b></a>: phone shop that shows which accessories fit your model · <a href="https://electrotech.ilyass-bd.workers.dev">Live demo</a></li>
+  <li><a href="https://github.com/Ilyass-bd/pharmacie-abrar"><b>Pharmacie Abrar</b></a>: pharmacy showcase with stock check and opening hours · <a href="https://pharmacie-abrar.ilyass-bd.workers.dev">Live demo</a></li>
 </ul>
 
 <h2>Toolbox</h2>
