@@ -3,15 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://ilyass-portfolio-two.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ilyass-badreddine-73ba8b270"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://www.behance.net/ilyassc"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="mailto:ilyass4work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ilyass-portfolio-two.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ilyass-badreddine-73ba8b270">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.behance.net/ilyassc">Behance</a> &nbsp;·&nbsp;
+  <a href="mailto:ilyass4work@gmail.com">Email</a>
 </p>
 
 <h2>About</h2>
 
-<p>Full-stack developer working with .NET Core, React, TypeScript and SQL Server. Migrating old applications to new technologies is a key part of my work: at my current company, I have migrated legacy VB.NET and ASPX applications to .NET Core and React with Clean Architecture, and I continue to do so.</p>
+<p><b>I turn legacy VB.NET and ASPX applications into maintainable .NET Core and React systems.</b></p>
+
+<p>I'm a full-stack developer working with .NET Core, React, TypeScript and SQL Server. At my current company I have migrated old applications to these technologies with Clean Architecture, and I continue to do so.</p>
 
 <p><b>Fields I have worked in</b></p>
 
@@ -62,6 +64,10 @@
 
 <h2>Toolbox</h2>
 
-<p><b>Front end</b><br><img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,angular,tailwind,bootstrap,html,css" alt="React, TypeScript, JavaScript, Next.js, Angular, Tailwind CSS, Bootstrap, HTML, CSS"></p>
-<p><b>Back end and data</b><br><img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,laravel,php,java,python,mysql,mongodb" alt="C#, .NET, Node.js, Express, Laravel, PHP, Java, Python, MySQL, MongoDB"></p>
-<p><b>Design and workflow</b><br><img src="https://skillicons.dev/icons?i=figma,ps,git,github,docker,postman,vercel" alt="Figma, Photoshop, Git, GitHub, Docker, Postman, Vercel"></p>
+<p><b>Front end:</b> React · TypeScript · JavaScript · Next.js · Angular · Tailwind CSS · Bootstrap · HTML · CSS<br>
+<b>Back end and data:</b> C# · .NET · Node.js · Express · Laravel · PHP · Java · Python · SQL Server · MySQL · MongoDB<br>
+<b>Design and workflow:</b> Figma · Photoshop · Git · GitHub · Docker · Postman · Vercel</p>
+
+<h2>Get in touch</h2>
+
+<p>Have a migration project, a role or an idea? <a href="mailto:ilyass4work@gmail.com">Send me an email</a> or connect on <a href="https://www.linkedin.com/in/ilyass-badreddine-73ba8b270">LinkedIn</a>.</p>
